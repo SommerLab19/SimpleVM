@@ -1,0 +1,2 @@
+# Dateien unverändert speichern: Windows PowerShell 5.1 braucht das BOM, die .cmd braucht CRLF.
+* -text
